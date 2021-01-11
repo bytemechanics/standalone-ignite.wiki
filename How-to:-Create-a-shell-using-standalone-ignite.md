@@ -66,29 +66,29 @@ You want to create a shell to be able to launch several commands with its own im
    ```
 1. Now you can invoke your command directly from the command line or through shell:
    * From command-line
-   ```
-   > java <myCommandPackage>.MyCommand1 arg1 arg2
-   ```
+     ```
+     > java <myCommandPackage>.MyCommand1 arg1 arg2
+     ```
    * Through shell **batch**
-   ```
-   > java <myShellPackage>.MyShell mycommand1 arg1 arg2;mycommand1 arg3 arg4
-   ```
-   This action will execute two times MyCommand1:
-   * One with arguments "arg1 arg2"
-   * One with arguments "arg3 arg4"
-   You can invoke directly multiple commands by splitting with ;
+     ```
+     > java <myShellPackage>.MyShell mycommand1 arg1 arg2;mycommand1 arg3 arg4
+     ```
+     This action will execute two times MyCommand1:
+     * One with arguments "arg1 arg2"
+     * One with arguments "arg3 arg4"
+     You can invoke directly multiple commands by splitting with ;
    * Through shell **interactive**  
-   ```
-   > java <myShellPackage>.MyShell mycommand1 arg1 arg2;mycommand1 arg3 arg4
-   =======================
-   My shell
-   =======================
-   (...)
-   >> mycommand1 arg1 arg2
-   //Command1 execution with arguments "arg1 arg2" 
-   (...)
-   >> mycommand1 arg3 arg4
-   //Command1 execution with arguments "arg3 arg4" 
-   (...)
-   >> exit
-   ```
+     ```
+     > java <myShellPackage>.MyShell mycommand1 arg1 arg2;mycommand1 arg3 arg4
+     =======================
+     My shell
+     =======================
+     (...)
+     >> mycommand1 arg1 arg2
+     //Command1 execution with arguments "arg1 arg2" 
+     (...)
+     >> mycommand1 arg3 arg4
+     //Command1 execution with arguments "arg3 arg4" 
+     (...)
+     >> exit
+     ```
