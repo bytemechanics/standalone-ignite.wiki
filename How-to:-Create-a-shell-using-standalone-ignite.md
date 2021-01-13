@@ -26,7 +26,7 @@ You want to create a shell to be able to launch several commands with its own im
                           .description("My shell descrtiption") //To show on help (optional)
                           .showBanner(true) //Enable banner
                           .arguments(_args) //pass arguments to the standalone
-                          .console(new ShellConsole((message,args) -> MessageFormat.format(message,args),false)) //Instantiate shell console
+                          .console(ShellConsole::new) //Instantiate default shell console using {} as placeholder for messages and without verbose
                        .build()
                            ignite();
         }
